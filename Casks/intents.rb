@@ -1,6 +1,6 @@
 cask "intents" do
-  version "1.7.0"
-  sha256 "fd6fff5911c9d15e3ca6369897e036152a9e606c742aa3f450ba12264a2b3e48"
+  version "1.8.0"
+  sha256 "f258847e6c62a224e0bad6a34a37a93f151a6930e302070c892b7ae8277e1017"
 
   url "https://github.com/coryparrry/Intents/releases/download/v#{version}/Intents-#{version}-macOS-arm64.dmg"
   name "Intents"
